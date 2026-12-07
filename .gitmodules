@@ -1,0 +1,3 @@
+[submodule "src/Utils/EntityManager"]
+	path = src/Utils/EntityManager
+	url = https://github.com/conpdepablo/EntityManager

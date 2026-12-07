@@ -7,7 +7,6 @@ export import RendererSFML.Window;
 
 export namespace TinyEngine
 {
-/// SFML implementation satisfying the RendererBackend concept.
 struct SFMLBackend
 {
   using Window = TinyEngine::Window;

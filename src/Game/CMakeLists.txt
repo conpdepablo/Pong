@@ -5,4 +5,6 @@ add_cpp_module(Game
    LIBS
       Renderer
       Utils
+      Physics
+      Input
 )

@@ -10,7 +10,6 @@ import RendererSFML.Window;
 
 export namespace TinyEngine
 {
-/// Draws 2D primitives onto an SFML Window.
 struct [[nodiscard]] Drawer
 {
   explicit Drawer(Window& window) noexcept
@@ -18,7 +17,6 @@ struct [[nodiscard]] Drawer
   {
   }
 
-  /// Draws a filled axis-aligned rectangle defined by box and color.
   auto DrawRectangle(Math::Box2D<float> const& box, Color const& color) -> void
   {
     auto const [x, y, width, height] = box.Get();

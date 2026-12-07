@@ -1,0 +1,9 @@
+add_cpp_module(Input
+   FILES
+      InputCmp.cxx
+      InputSys.cxx
+   LIBS
+      Utils
+      Physics
+      Renderer
+)

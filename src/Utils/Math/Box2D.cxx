@@ -33,7 +33,7 @@ struct [[nodiscard]] Box2D
   {
   }
 
-  [[nodiscard]] constexpr auto Origin(this auto&& self) { return self.origin_; }
+  [[nodiscard]] constexpr auto& Origin(this auto&& self) noexcept { return self.origin_; }
   [[nodiscard]] constexpr auto End(this auto&& self) { return self.origin_ + Vector2Dt{ self.width_, self.height_ }; }
   [[nodiscard]] constexpr auto Get() const noexcept { return std::tuple{ origin_.X(), origin_.Y(), width_, height_ }; }
   [[nodiscard]] constexpr auto Width() const noexcept { return width_; }

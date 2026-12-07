@@ -14,7 +14,7 @@ struct [[nodiscard]] Window
   explicit Window(Math::Vector2D<std::uint32_t> const& size)
       : width_{ size.X() }
       , height_{ size.Y() }
-      , window_{ sf::VideoMode({ size.X(), size.Y() }), "SFML works!" }
+      , window_{ sf::VideoMode({ size.X(), size.Y() }), "Pong" }
   {
   }
 

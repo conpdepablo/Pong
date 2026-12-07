@@ -25,9 +25,10 @@ template <typename E, typename W>
 concept EventManagerConcept =
   WindowConcept<W> &&
   std::constructible_from<E, W&> &&
-  requires(E events)
+  requires(E events, E const cevents, Key const key)
   {
     { events.PollEvents() } -> std::same_as<void>;
+    { cevents.IsKeyPressed(key) } -> std::same_as<bool>;
   };
 
 template <typename D, typename W>
